@@ -1,0 +1,13 @@
+/* DEVELOPER: Peyton Mendler, IS117-001, Fall 2026 */
+body { background-color: #f4f6f8; color: #222; font-family: Arial, sans-serif; }
+.site-header { background-color: #12345a; color: white; padding: 1.5rem 1rem; text-align: center; }
+.navbar { background-color: #204d78 !important; }
+main { padding-top: 2rem; padding-bottom: 2rem; }
+.home-hero { background-color: #dce8f2; border-radius: 8px; padding: 3rem 1.5rem; text-align: center; }
+.card { height: 100%; }
+.card-img-top { height: 200px; object-fit: cover; }
+.page-panel { background-color: white; border-radius: 8px; padding: 2rem; }
+footer { background-color: #12345a; color: white; padding: 1.25rem 1rem; text-align: center; }
+footer a { color: white; margin: 0 .4rem; }
+footer a:hover { color: #dce8f2; }
+@media (max-width: 576px) { .home-hero { padding: 2rem 1rem; } .page-panel { padding: 1.25rem; } }

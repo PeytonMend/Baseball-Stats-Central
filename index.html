@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- DEVELOPER: Peyton Mendler, IS117-001, Fall 2026 -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Home | Baseball Stats Central</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="d-flex flex-column min-vh-100">
+    <header class="site-header"><div class="container"><h1>Baseball Stats Central</h1><p class="mb-0">Learn more about the numbers behind the game</p></div></header>
+    <nav class="navbar navbar-expand-lg navbar-dark"><div class="container">
+        <a class="navbar-brand" href="index.html">BSC</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+        <div class="collapse navbar-collapse" id="mainNav"><ul class="navbar-nav">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Players</a>
+                <ul class="dropdown-menu"><li><a class="dropdown-item" href="players.html">All Players</a></li><li><a class="dropdown-item" href="batters.html">Batters</a></li><li><a class="dropdown-item" href="pitchers.html">Pitchers</a></li></ul>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="statistics.html">Statistics</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul></div></div></nav>
+    <main class="container flex-shrink-0">
+        <section class="home-hero mb-5"><h2>Welcome to Baseball Stats Central</h2>
+            <p class="lead">Explore players and the statistics that tell the story of baseball.</p><a class="btn btn-primary" href="players.html">Explore Players</a></section>
+        <section><h2 class="text-center mb-4">Featured Players</h2><div class="row g-4">
+            <div class="col-12 col-md-4"><div class="card shadow-sm"><img src="images/aaron-judge.jpg" class="card-img-top" alt="Aaron Judge playing baseball"><div class="card-body"><h3 class="card-title h5">Aaron Judge</h3>
+                <p class="card-text">Explore power hitting, home runs, and offensive statistics.</p><a href="batters.html" class="btn btn-outline-primary">View Batters</a></div></div></div>
+            <div class="col-12 col-md-4"><div class="card shadow-sm"><img src="images/shohei-ohtani.jpg" class="card-img-top" alt="Shohei Ohtani playing baseball"><div class="card-body"><h3 class="card-title h5">Shohei Ohtani</h3>
+                <p class="card-text">Explore the numbers behind an all-around baseball player.</p><a href="batters.html" class="btn btn-outline-primary">View Batters</a></div></div></div>
+            <div class="col-12 col-md-4"><div class="card shadow-sm"><img src="images/pitcher.jpg" class="card-img-top" alt="Baseball pitcher throwing a pitch"><div class="card-body"><h3 class="card-title h5">Pitchers</h3>
+                <p class="card-text">Find out how ERA, strikeouts, and other stats measure pitchers.</p><a href="pitchers.html" class="btn btn-outline-primary">View Pitchers</a></div></div></div>
+        </div></section>
+    </main>
+    <footer class="mt-auto"><div class="container"><p class="mb-2">Copyright &copy; 2026 Peyton Mendler</p>
+        <a href="terms.html">Terms of Use</a> | <a href="privacy.html">Privacy Statement</a> | <a href="contact.html">Contact</a>
+    </div></footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
